@@ -10,7 +10,7 @@ type = "resources"
 
 Ohio residents can vote in person on Election Day, vote early, or request an absentee ballot by mail. Any registered Ohio voter can request an absentee ballot without needing a specific reason.
 
-Ohio requires an accepted form of photo identification for in-person voting, such as an Ohio driver's license, state ID, U.S. passport, or military ID. College student IDs are not currently accepted for in-person voting.
+Ohio requires an accepted form of photo identification for in person voting, such as an Ohio driver's license, state ID, U.S. passport, or military ID. College student IDs are not accepted for in person voting.
 
 ## College Students
 
@@ -26,7 +26,7 @@ Students could visit an approved campus verification center, present their stude
 
 Once verified, students could securely cast their ballot through the VOTE application for the state and district where they are registered.
 
-Our proposal would expand identification options for students and reduce the need to travel home or mail absentee ballots.
+Our proposal would expand identification options for students and remove the need to travel home or mail absentee ballots.
 
 This system would require changes to Ohio election laws, approval from election officials, and security testing before becoming an official voting option.
 
