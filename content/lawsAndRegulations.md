@@ -10,7 +10,7 @@ In the United States, voting laws are established at both the federal and state 
 
 To vote in elections, people generally must be U.S. citizens, meet their state's residency requirements, be at least 18 years old, and meet their state's voter registration and eligibility rules. Most Americans currently vote in person, through early voting, or by submitting absentee or mail-in ballots.
 
-Although technology is widely used in elections, most states do not allow voters to submit completed ballots through the internet. Concerns about cybersecurity, voter privacy, and election integrity have limited the adoption of online voting. However, some states have introduced electronic ballot return options for certain groups, including military personnel, overseas voters, and individuals with disabilities.
+Although technology plays an important role in elections, most states do not allow voters to submit completed ballots online. Concerns about cybersecurity, voter privacy, and election integrity have limited the adoption of online voting. However, some states have introduced electronic ballot return options for certain groups, including military personnel, overseas voters, and individuals with disabilities.
 
 
 ### [Kentucky](/resources/kentucky/)
