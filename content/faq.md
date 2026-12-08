@@ -33,7 +33,7 @@ title = 'Frequently Asked Questions'
 
 - [Technical Issue: Can't register to vote on 'VOTE: Mobile Voting' app?](/forum/registerHelp/)
 - [Research help for upcoming election](/forum/polyHelp/)
-
+- [College: Which address do I use for mobile voting verification?](/forum/addressQuestion//)
 
 
 

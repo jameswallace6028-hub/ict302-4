@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Thu, 19 Nov 2026 09:54:22 -0500</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 18:42:10 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/forum/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Out-of-State College Student: Which address do I use for mobile voting verification?</title>
+				<link>http://localhost:1313/forum/addressquestion/</link>
+				<pubDate>Mon, 07 Dec 2026 18:42:10 -0500</pubDate>
+				<guid>http://localhost:1313/forum/addressquestion/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Leroy Jenkins&lt;/strong&gt; | &lt;em&gt;Unverified User&lt;/em&gt; | Today, 6:42 PM&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Hey everyone, I&amp;rsquo;m a sophomore attending college out of state and living in an on-campus dorm. When I go to verify my voter registration in the app, should I enter my dorm address here at school or my permanent home address back with my parents? I don&amp;rsquo;t want my verification to fail because the address on my driver&amp;rsquo;s license doesn&amp;rsquo;t match my dorm.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Accessibility Issue: Screen reader skipping candidate bios on the sample ballot</title>
+				<link>http://localhost:1313/forum/regulationshelp/</link>
+				<pubDate>Mon, 07 Dec 2026 11:30:45 -0500</pubDate>
+				<guid>http://localhost:1313/forum/regulationshelp/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Devon Brooks&lt;/strong&gt; | &lt;em&gt;Unverified User&lt;/em&gt; | Today, 11:30 AM&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Hey all, I&amp;rsquo;m testing out the sample ballot feature with VoiceOver enabled on iOS. It reads the candidate names and party affiliations fine, but whenever I swipe right to read the candidate statements, focus jumps straight to the next race. Anyone know a workaround?&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;ElenaTech&lt;/strong&gt; | &lt;em&gt;Community Helper&lt;/em&gt; | Today, 11:48 AM&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Hey Devon, I just reproduced this on iOS! The candidate bio cards are currently collapsed inside an accordion container that VoiceOver treats as decorative text unless expanded first.&lt;/p&gt;&#xA;&lt;p&gt;Try double-tapping directly on the &lt;strong&gt;&amp;ldquo;View Candidate Statement&amp;rdquo;&lt;/strong&gt; label before swiping right—that forces focus into the text block. I&amp;rsquo;ve also flagged this for the dev team so they can fix the tab order in the next patch.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
 			<item>
 				<title>Technical Issue: Can&#39;t register to vote on &#39;VOTE: Mobile Voting&#39; app?</title>
 				<link>http://localhost:1313/forum/registerhelp/</link>
