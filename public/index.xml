@@ -48,5 +48,12 @@
 				<guid>http://localhost:1313/resources/west-virginia/</guid>
 				<description>&lt;h2 id=&#34;voting-in-west-virginia&#34;&gt;Voting in West Virginia&lt;/h2&gt;&#xA;&lt;p&gt;West Virginia residents can vote in person on Election Day, vote early, or request an absentee ballot if eligible. The state also allows certain voters, including eligible military personnel, overseas voters, and individuals with physical disabilities, to submit ballots electronically.&lt;/p&gt;&#xA;&lt;h2 id=&#34;college-students&#34;&gt;College Students&lt;/h2&gt;&#xA;&lt;p&gt;West Virginia allows college students attending school outside their home county to request absentee ballots if they cannot vote in person during the available voting period.&lt;/p&gt;</description>
 			</item>
+			<item>
+				<title>About</title>
+				<link>http://localhost:1313/about/</link>
+				<pubDate>Thu, 08 Oct 2026 11:48:13 -0400</pubDate>
+				<guid>http://localhost:1313/about/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>
